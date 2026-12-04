@@ -14,8 +14,7 @@
    <top>
       <VBox BorderPane.alignment="CENTER">
          <children>
-            <fx:include fx:id="menuBar" source="Menu.fxml" />
-
+            
             <HBox alignment="CENTER_LEFT" spacing="20.0" style="-fx-background-color: linear-gradient(to right, #4f46e5, #7c3aed);">
                <padding>
                   <Insets bottom="28.0" left="40.0" right="40.0" top="28.0" />
