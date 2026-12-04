@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="TOP_CENTER" minHeight="768.0" minWidth="1366.0" prefHeight="768.0" prefWidth="1366.0" style="-fx-background-color: #f4f6fb;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="login.front.end.view.SignUpController">
+   <children>
+      <VBox alignment="CENTER" prefHeight="113.0" style="-fx-background-color: linear-gradient(to right, #4f46e5, #7c3aed);">
+         <children>
+            <Label text="Registrarse" textFill="WHITE">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+
+      <VBox alignment="CENTER" spacing="18.0" VBox.vgrow="ALWAYS">
+         <padding>
+            <Insets bottom="28.0" left="40.0" right="40.0" top="28.0" />
+         </padding>
+         <children>
+            <GridPane hgap="80.0" maxWidth="820.0" vgap="14.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" percentWidth="50.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" percentWidth="50.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints vgrow="SOMETIMES" />
+                  <RowConstraints vgrow="SOMETIMES" />
+                  <RowConstraints vgrow="SOMETIMES" />
+                  <RowConstraints vgrow="SOMETIMES" />
+                  <RowConstraints vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <VBox spacing="6.0" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                     <children>
+                        <Label text="Introduce tu nombre:">
+                           <font><Font size="14.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtNombre" prefHeight="34.0" promptText="Nombre...">
+                           <font><Font size="14.0" /></font>
+                        </TextField>
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="6.0" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                     <children>
+                        <Label text="Introduce tu apellido:">
+                           <font><Font size="14.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtApellido" prefHeight="34.0" promptText="Apellido...">
+                           <font><Font size="14.0" /></font>
+                        </TextField>
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="6.0" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                     <children>
+                        <Label text="Domicilio:">
+                           <font><Font size="14.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtDomicilio" prefHeight="34.0" promptText="Calle...">
+                           <font><Font size="14.0" /></font>
+                        </TextField>
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="6.0" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                     <children>
+                        <Label text="Introduce tu ciudad:">
+                           <font><Font size="14.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtCiudad" prefHeight="34.0" promptText="Ciudad...">
+                           <font><Font size="14.0" /></font>
+                        </TextField>
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="6.0" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                     <children>
+                        <Label text="Introduce tu correo:">
+                           <font><Font size="14.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtEmail" prefHeight="34.0" promptText="ejemplo@correo.com">
+                           <font><Font size="14.0" /></font>
+                        </TextField>
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="6.0" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                     <children>
+                        <Label text="Estado:">
+                           <font><Font size="14.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtEstado" prefHeight="34.0" promptText="Estado...">
+                           <font><Font size="14.0" /></font>
+                        </TextField>
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="6.0" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                     <children>
+                        <Label text="Código postal:">
+                           <font><Font size="14.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtCodigoPostal" prefHeight="34.0" promptText="Código postal...">
+                           <font><Font size="14.0" /></font>
+                        </TextField>
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="6.0" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                     <children>
+                        <Label text="Número de teléfono:">
+                           <font><Font size="14.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtTelefono" prefHeight="34.0" promptText="Teléfono o móvil">
+                           <font><Font size="14.0" /></font>
+                        </TextField>
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="6.0" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                     <children>
+                        <Label text="Crea una contraseña:">
+                           <font><Font size="14.0" /></font>
+                        </Label>
+                        <PasswordField fx:id="pwdPassword" prefHeight="34.0" promptText="Nueva contraseña...">
+                           <font><Font size="14.0" /></font>
+                        </PasswordField>
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="6.0" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                     <children>
+                        <Label text="Introduce de nuevo la contraseña:">
+                           <font><Font size="14.0" /></font>
+                        </Label>
+                        <PasswordField fx:id="pwdConfirmPassword" prefHeight="34.0" promptText="Contraseña">
+                           <font><Font size="14.0" /></font>
+                        </PasswordField>
+                     </children>
+                  </VBox>
+               </children>
+            </GridPane>
+
+            <Label fx:id="lblError" alignment="CENTER" maxWidth="820.0" minHeight="22.0" textFill="#d32f2f">
+               <font><Font size="14.0" /></font>
+            </Label>
+
+            <Separator maxWidth="960.0" />
+
+            <Button fx:id="btnSignUp" defaultButton="true" mnemonicParsing="false" onAction="#handleSignUp" prefHeight="42.0" prefWidth="260.0" style="-fx-background-color: linear-gradient(to right, #4f46e5, #7c3aed); -fx-background-radius: 6; -fx-text-fill: white; -fx-cursor: hand;" text="Crear nueva cuenta">
+               <font><Font size="18.0" /></font>
+            </Button>
+
+            <HBox alignment="CENTER" spacing="4.0">
+               <children>
+                  <Label text="¿Ya tienes una cuenta?">
+                     <font><Font size="14.0" /></font>
+                  </Label>
+                  <Hyperlink fx:id="linkSignIn" onAction="#handleGoToSignIn" text="Inicia sesión">
+                     <font><Font size="14.0" /></font>
+                  </Hyperlink>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</VBox>

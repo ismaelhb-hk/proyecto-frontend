@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane minHeight="768.0" minWidth="1366.0" prefHeight="768.0" prefWidth="1366.0" style="-fx-background-color: #f4f6fb;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="login.front.end.view.MainWindowController">
+
+   <top>
+      <VBox BorderPane.alignment="CENTER">
+         <children>
+            <fx:include fx:id="menuBar" source="Menu.fxml" />
+
+            <HBox alignment="CENTER_LEFT" spacing="20.0" style="-fx-background-color: linear-gradient(to right, #4f46e5, #7c3aed);">
+               <padding>
+                  <Insets bottom="28.0" left="40.0" right="40.0" top="28.0" />
+               </padding>
+               <children>
+                  <VBox spacing="6.0">
+                     <children>
+                        <Label fx:id="lblWelcome" style="-fx-text-fill: white; -fx-font-size: 28px; -fx-font-weight: bold;" text="Bienvenido" />
+                        <Label style="-fx-text-fill: #e0e7ff; -fx-font-size: 14px;" text="Control Z Solutions" />
+                     </children>
+                  </VBox>
+
+                  <Region HBox.hgrow="ALWAYS" />
+
+                  <HBox alignment="CENTER_RIGHT" spacing="18.0">
+                     <children>
+                        <Label fx:id="lblUserRole" style="-fx-text-fill: #e0e7ff; -fx-font-size: 13px;" text="Usuario" />
+                        <Hyperlink fx:id="linkChangePassword" onAction="#handleChangePassword" style="-fx-text-fill: white; -fx-font-size: 14px;" text="Cambiar contraseña" />
+                        <Hyperlink fx:id="linkLogout" onAction="#handleLogout" style="-fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;" text="Cerrar sesión" />
+                     </children>
+                  </HBox>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </top>
+
+   <center>
+      <VBox alignment="CENTER" spacing="28.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+         </padding>
+         <children>
+            <Label style="-fx-text-fill: #1e293b; -fx-font-size: 22px; -fx-font-weight: bold;" text="¿Qué quieres hacer hoy?" />
+
+            <HBox alignment="CENTER" spacing="24.0">
+               <children>
+
+                  <VBox fx:id="boxBuy" prefHeight="210.0" prefWidth="320.0" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 8; -fx-border-color: #cbd5e1; -fx-border-radius: 8;">
+                     <padding>
+                        <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+                     </padding>
+                     <children>
+                        <Label style="-fx-text-fill: #1e293b; -fx-font-size: 17px; -fx-font-weight: bold;" text="Comprar productos" />
+                        <Label style="-fx-text-fill: #475569; -fx-font-size: 13.5px;" text="Consulta el catálogo disponible y realiza un nuevo pedido." wrapText="true" />
+                        <Region VBox.vgrow="ALWAYS" />
+                        <Button fx:id="btnGoBuy" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleGoBuy" prefHeight="42.0" style="-fx-background-color: #4f46e5; -fx-background-radius: 8; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand;" text="Ir a comprar" />
+                     </children>
+                  </VBox>
+
+                  <VBox fx:id="boxMyOrders" prefHeight="210.0" prefWidth="320.0" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 8; -fx-border-color: #cbd5e1; -fx-border-radius: 8;">
+                     <padding>
+                        <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+                     </padding>
+                     <children>
+                        <Label style="-fx-text-fill: #1e293b; -fx-font-size: 17px; -fx-font-weight: bold;" text="Mis órdenes" />
+                        <Label style="-fx-text-fill: #475569; -fx-font-size: 13.5px;" text="Revisa el estado y el historial de tus pedidos." wrapText="true" />
+                        <Region VBox.vgrow="ALWAYS" />
+                        <Button fx:id="btnMyOrders" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleMyOrders" prefHeight="42.0" style="-fx-background-color: white; -fx-border-color: #cbd5e1; -fx-border-radius: 8; -fx-background-radius: 8; -fx-text-fill: #334155; -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand;" text="Ver mis órdenes" />
+                     </children>
+                  </VBox>
+
+                  <VBox fx:id="boxManageItems" prefHeight="210.0" prefWidth="320.0" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 8; -fx-border-color: #cbd5e1; -fx-border-radius: 8;">
+                     <padding>
+                        <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+                     </padding>
+                     <children>
+                        <Label style="-fx-text-fill: #1e293b; -fx-font-size: 17px; -fx-font-weight: bold;" text="Gestionar items" />
+                        <Label style="-fx-text-fill: #475569; -fx-font-size: 13.5px;" text="Administra los productos y el stock del almacén." wrapText="true" />
+                        <Region VBox.vgrow="ALWAYS" />
+                        <Button fx:id="btnManageItems" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleManageItems" prefHeight="42.0" style="-fx-background-color: #1e293b; -fx-background-radius: 8; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand;" text="Gestionar items" />
+                     </children>
+                  </VBox>
+
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </center>
+</BorderPane>

@@ -1,0 +1,23 @@
+# NetBeans
+/build/
+/dist/
+/nbproject/private/
+nbbuild/
+nbdist/
+
+# Binarios y empaquetados de Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Volcados de error de la JVM (habituales al depurar JavaFX)
+hs_err_pid*
+replay_pid*
+
+# Archivos ocultos del sistema operativo y temporales
+Thumbs.db
+desktop.ini
+.DS_Store
+*.bak
+*.tmp
