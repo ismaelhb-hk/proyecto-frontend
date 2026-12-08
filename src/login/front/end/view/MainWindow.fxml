@@ -70,8 +70,8 @@
                         <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
                      </padding>
                      <children>
-                        <Label style="-fx-text-fill: #1e293b; -fx-font-size: 17px; -fx-font-weight: bold;" text="Mis órdenes" />
-                        <Label style="-fx-text-fill: #475569; -fx-font-size: 13.5px;" text="Revisa el estado y el historial de tus pedidos." wrapText="true" />
+                        <Label fx:id="lblOrdersTitle" style="-fx-text-fill: #1e293b; -fx-font-size: 17px; -fx-font-weight: bold;" text="Mis órdenes" />
+                        <Label fx:id="lblOrdersDescription" style="-fx-text-fill: #475569; -fx-font-size: 13.5px;" text="Revisa el estado y el historial de tus pedidos." wrapText="true" />
                         <Region VBox.vgrow="ALWAYS" />
                         <Button fx:id="btnMyOrders" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleMyOrders" prefHeight="42.0" style="-fx-background-color: white; -fx-border-color: #cbd5e1; -fx-border-radius: 8; -fx-background-radius: 8; -fx-text-fill: #334155; -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand;" text="Ver mis órdenes" />
                      </children>
